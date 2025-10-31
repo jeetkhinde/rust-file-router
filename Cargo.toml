@@ -1,0 +1,17 @@
+[package]
+name = "rust-file-router"
+version = "0.1.0"
+edition = "2024"
+authors = ["jeetkhinde@icloud.com"]
+license = "MIT OR Apache-2.0"
+description = "Next.js-inspired file-based routing for Rust web frameworks"
+repository = "https://github.com/jeetkhinde/rust-file-router"
+documentation = "https://docs.rs/rust-file-router"
+readme = "README.md"
+keywords = ["routing", "file-based", "nextjs", "rust", "web"]
+categories = ["web-programming"]
+
+[dependencies]
+# Zero dependencies! 🎉
+
+[dev-dependencies]
